@@ -1,0 +1,1 @@
+{"thread_id": "01a21cfd-95be-73f0-ad10-9e6903b09440", "checks": [{"id": "item_1", "type": "command_execution", "command": "\"C:\\\\WINDOWS\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"& .\\\\NetworkCheckSimulator.exe T1 link\"", "aggregated_output": "false\r\n", "exit_code": 0, "status": "completed"}]}
